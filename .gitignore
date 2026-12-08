@@ -1,0 +1,21 @@
+# Build outputs
+build/
+build-debug/
+*.user
+
+# Local runtime binaries and temp files
+runtime/
+
+# AI model weights (too large for git)
+models/*
+!models/.gitkeep
+
+# User generated outputs, characters, projects, and local INI settings
+outputs/
+characters/
+projects/
+imagine_settings.ini
+
+# OS / IDE clutter
+.DS_Store
+Thumbs.db

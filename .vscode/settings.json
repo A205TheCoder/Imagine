@@ -1,0 +1,14 @@
+{
+  "cmake.cmakePath": "C:/Qt/Tools/CMake_64/bin/cmake.exe",
+  "cmake.configureOnOpen": true,
+  "cmake.useCMakePresets": "always",
+  "cmake.buildDirectory": "${workspaceFolder}/build",
+  "cmake.environment": {
+    "PATH": "C:/Qt/6.12.1/mingw_64/bin;C:/Qt/Tools/mingw1510_64/bin;C:/Qt/Tools/Ninja;${env:PATH}"
+  },
+  "C_Cpp.default.configurationProvider": "ms-vscode.cmake-tools",
+  "files.associations": {
+    "*.h": "cpp",
+    "*.cpp": "cpp"
+  }
+}

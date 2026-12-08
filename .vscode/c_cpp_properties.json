@@ -1,0 +1,33 @@
+{
+  "configurations": [
+    {
+      "name": "Qt6-MinGW-x64",
+      "includePath": [
+        "${workspaceFolder}/src",
+        "${workspaceFolder}/tests",
+        "C:/Qt/6.12.1/mingw_64/include",
+        "C:/Qt/6.12.1/mingw_64/include/QtCore",
+        "C:/Qt/6.12.1/mingw_64/include/QtGui",
+        "C:/Qt/6.12.1/mingw_64/include/QtWidgets",
+        "C:/Qt/6.12.1/mingw_64/include/QtNetwork",
+        "C:/Qt/6.12.1/mingw_64/include/QtConcurrent",
+        "C:/Qt/6.12.1/mingw_64/include/QtTest"
+      ],
+      "defines": [
+        "UNICODE",
+        "_UNICODE",
+        "QT_CORE_LIB",
+        "QT_GUI_LIB",
+        "QT_WIDGETS_LIB",
+        "QT_NETWORK_LIB",
+        "QT_CONCURRENT_LIB"
+      ],
+      "compilerPath": "C:/Qt/Tools/mingw1510_64/bin/g++.exe",
+      "cStandard": "c17",
+      "cppStandard": "c++20",
+      "intelliSenseMode": "windows-gcc-x64",
+      "configurationProvider": "ms-vscode.cmake-tools"
+    }
+  ],
+  "version": 4
+}

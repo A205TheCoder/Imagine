@@ -1,0 +1,46 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Configure & Build (Release)",
+      "type": "shell",
+      "command": "C:/Qt/Tools/CMake_64/bin/cmake.exe --preset qt-mingw-release && C:/Qt/Tools/CMake_64/bin/cmake.exe --build --preset qt-mingw-release",
+      "options": {
+        "cwd": "${workspaceFolder}",
+        "env": {
+          "PATH": "C:/Qt/6.12.1/mingw_64/bin;C:/Qt/Tools/mingw1510_64/bin;C:/Qt/Tools/Ninja;${env:PATH}"
+        }
+      },
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": ["$gcc"]
+    },
+    {
+      "label": "Run ImagineStudio",
+      "type": "shell",
+      "command": "${workspaceFolder}/build/ImagineStudio.exe",
+      "dependsOn": "Configure & Build (Release)",
+      "options": {
+        "cwd": "${workspaceFolder}",
+        "env": {
+          "PATH": "C:/Qt/6.12.1/mingw_64/bin;C:/Qt/Tools/mingw1510_64/bin;${env:PATH}"
+        }
+      }
+    },
+    {
+      "label": "Run Unit Tests",
+      "type": "shell",
+      "command": "C:/Qt/Tools/CMake_64/bin/ctest.exe --test-dir ${workspaceFolder}/build --output-on-failure",
+      "dependsOn": "Configure & Build (Release)",
+      "options": {
+        "cwd": "${workspaceFolder}",
+        "env": {
+          "PATH": "C:/Qt/6.12.1/mingw_64/bin;C:/Qt/Tools/mingw1510_64/bin;${env:PATH}"
+        }
+      },
+      "group": "test"
+    }
+  ]
+}
